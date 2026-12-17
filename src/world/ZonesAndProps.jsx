@@ -295,7 +295,7 @@ function PersonalLabProps() {
         </Suspense>
       </mesh>
       <Text position={[0, 2.68, -1.05]} fontSize={0.28} color="#F3E8FF" anchorX="center">
-        MOVARA [E]
+        MOVARA
       </Text>
       <mesh position={[0, 0.42, 0.5]} castShadow receiveShadow>
         <boxGeometry args={[2.2, 0.84, 0.75]} />
