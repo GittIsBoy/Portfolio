@@ -10,7 +10,7 @@ export const PORTFOLIO_PROFILE = {
     'https://wa.me/6282258523573?text=Hi%20Sigit,%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect.',
   linkedin: 'https://www.linkedin.com/in/sigit-wahab-albi-b3736b288',
   github: 'https://github.com/GittIsBoy',
-  existingPortfolio: 'https://sigit-wa-portofolio.pages.dev/',
+  existingPortfolio: 'https://sigit-wa-portfolio.pages.dev/',
   summary:
     'Junior Programmer with a strong focus on Unity development and C# programming. Experienced in developing interactive simulation applications, implementing application and gameplay systems, building user interfaces, integrating applications with Web APIs, and troubleshooting performance issues. Also familiar with backend web development using PHP, Laravel, JavaScript, and MySQL through personal projects.',
 };
