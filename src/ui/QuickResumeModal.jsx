@@ -86,7 +86,7 @@ export default function QuickResumeModal({ onClose }) {
             </div>
           ))}
           <div style={{ padding: 12, borderRadius: 10, border: '1px solid var(--border-subtle)', background: 'rgba(255,255,255,0.02)' }}>
-            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>{PERSONAL_PROJECT.title} (Personal Project)</div>
+            <div style={{ fontWeight: 700, fontSize: '0.92rem' }}>{PERSONAL_PROJECT.title} (Personal Hobby Project)</div>
             <p style={{ margin: '4px 0 8px', fontSize: '0.82rem', color: 'var(--text-secondary)' }}>{PERSONAL_PROJECT.description}</p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
               {PERSONAL_PROJECT.technologies.map((t) => (

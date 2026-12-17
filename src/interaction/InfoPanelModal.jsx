@@ -348,6 +348,26 @@ export default function InfoPanelModal({ item, onClose, onOpenQuickCV }) {
         {/* 5. Personal Lab — MOVARA */}
         {item.type === 'movara' && (
           <div>
+            {PERSONAL_PROJECT.screenshot && (
+              <div
+                style={{
+                  borderRadius: 12,
+                  overflow: 'hidden',
+                  border: '1px solid var(--border-subtle)',
+                  marginBottom: 16,
+                  background: '#060b16',
+                }}
+              >
+                <img
+                  src={encodeURI(PERSONAL_PROJECT.screenshot)}
+                  alt="MOVARA preview"
+                  style={{ width: '100%', maxHeight: 320, objectFit: 'cover', display: 'block' }}
+                />
+              </div>
+            )}
+            <div style={{ color: '#fdba74', fontSize: '0.84rem', fontWeight: 600, marginBottom: 6 }}>
+              {PERSONAL_PROJECT.category}
+            </div>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem', lineHeight: 1.65, marginBottom: 14 }}>
               {PERSONAL_PROJECT.description}
             </p>

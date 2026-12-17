@@ -174,10 +174,11 @@ export const PROFESSIONAL_PROJECTS = [
 export const PERSONAL_PROJECT = {
   id: 'movara',
   title: 'MOVARA',
-  category: 'Personal Web Project',
+  category: 'Personal Hobby Web Project',
   website: 'https://movara.fun',
+  screenshot: '/Images/movara.png',
   description:
-    'Built MOVARA, a personal film and series discovery/streaming-style web project using PHP, Laravel, JavaScript, and MySQL, separate from employment projects at PT Savana Madani Teknologi. Features automated content synchronization workflows and TMDB metadata integration.',
+    'Built MOVARA as a personal hobby and learning web development project using PHP, Laravel, JavaScript, and MySQL. Created purely to practice full-stack web architecture, automated TMDB metadata synchronization workflows, and database management.',
   technologies: ['PHP', 'Laravel', 'JavaScript', 'MySQL', 'Git'],
 };
 
@@ -352,8 +353,8 @@ export const INTERACTABLES = [
     id: 'lab-movara',
     zone: 'Personal Lab',
     type: 'movara',
-    label: 'MOVARA Media Kiosk',
-    teaser: 'Personal Laravel + MySQL web app at movara.fun',
+    label: 'MOVARA',
+    teaser: 'Personal hobby Laravel + MySQL web project',
     actionText: 'Inspect MOVARA',
     position: [11.5, 1.3, 1.2],
     radius: 3.6,

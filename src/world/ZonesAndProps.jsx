@@ -280,7 +280,7 @@ function ProjectBooth({ project, interactable, rotY = 0 }) {
   );
 }
 
-/* D. Personal Lab — MOVARA Media Kiosk */
+/* D. Personal Lab — MOVARA */
 function PersonalLabProps() {
   return (
     <group position={[11.5, 0.12, 1.5]} rotation={[0, -Math.PI / 2, 0]}>
@@ -288,15 +288,14 @@ function PersonalLabProps() {
         <boxGeometry args={[4.4, 2.9, 0.22]} />
         <meshStandardMaterial color="#1E1B4B" roughness={0.7} />
       </mesh>
-      <mesh position={[0, 1.6, -1.05]}>
-        <planeGeometry args={[3.4, 1.75]} />
-        <meshStandardMaterial color="#581C87" emissive="#9333EA" emissiveIntensity={0.75} />
+      <mesh position={[0, 1.55, -1.07]}>
+        <planeGeometry args={[3.5, 1.95]} />
+        <Suspense fallback={<meshStandardMaterial color="#312E81" />}>
+          <ProjectScreenTexture url="/Images/movara.png" />
+        </Suspense>
       </mesh>
-      <Text position={[0, 1.7, -1.02]} fontSize={0.42} color="#F3E8FF" anchorX="center">
-        MOVARA
-      </Text>
-      <Text position={[0, 1.25, -1.02]} fontSize={0.16} color="#D8B4FE" anchorX="center">
-        https://movara.fun &bull; Press [E]
+      <Text position={[0, 2.68, -1.05]} fontSize={0.28} color="#F3E8FF" anchorX="center">
+        MOVARA [E]
       </Text>
       <mesh position={[0, 0.42, 0.5]} castShadow receiveShadow>
         <boxGeometry args={[2.2, 0.84, 0.75]} />
